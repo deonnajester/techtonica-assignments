@@ -4,3 +4,4 @@
 //4. I know that an alert will pop up when the html file is loaded and the user has to click "OK" before continuing. I like that feature
 alert("Flip the coin is a quick game of luck where one player picks heads and the other player picks tails before a coin is thrown in the air and when it hits the surface area being used. Whichever side faces up when it lands wins. It is used as a fast way to determine a discision or a friendly game between friends. The odds are 50/50! Do you need a tie breaker... try the 'Best Two out of Three' flips Enjoy!!'" ); // I made the comment that this is a function. After researching on google this is called a method not a function because i did not use function before the method.
 //5. var/let/const. All three are used to declare a variable. 
+//6. var is the orignial use in the older versions of javascript. 
