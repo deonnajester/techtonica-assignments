@@ -1,4 +1,4 @@
 //1. This is how I will make comments in my js file
 //2. I am not confident with javascript. 
 //3. I know one of the first things that I want to add is an alert. 
-alert(); // I made the comment that this is a function. After researching on google this is called a method not a function because i did not use function before the method.
+alert("Flip the coin is a quick game of luck where one player picks heads and the other player picks tails before a coin is thrown in the air and when it hits the surface area being used. Whichever side faces up when it lands wins. It is used as a fast way to determine a discision or a friendly game between friends. The odds are 50/50! Do you need a tie breaker... try the 'Best Two out of Three' flips Enjoy!!'" ); // I made the comment that this is a function. After researching on google this is called a method not a function because i did not use function before the method.
