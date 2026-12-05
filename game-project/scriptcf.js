@@ -10,5 +10,6 @@ alert("Flip the coin is a quick game of luck where one player picks heads and th
 function coinFlipper(Heads, Tails) { // I understand that I can create my own fuction by using the word function in lowercase, followed by the name with () includung the perameters inside the (). Curly brackets are included after that {}
 
 // I understand that in this area I would add more information like a loop or if/else statement.  
-  if c
+  //if coinFlipper is Heads 
+  // if not then it is Tails
 }
