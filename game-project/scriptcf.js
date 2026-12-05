@@ -7,7 +7,8 @@ alert("Flip the coin is a quick game of luck where one player picks heads and th
 //6. var is the orignial use in the older versions of javascript. 
 //7. const and let are used in the modern version and takes the place of var when declaring a variable.
 //8. I understand const to be a used when you do not intend to change the variable that is declared. WHen using let, I am able to set a variable at the beginning of my file then later change that declared variable by using let once more. Once that is complete, let will cancel the orignal declared variable and take on the new declared variable.
-function CoinFlipper(Heads, Tails) { // I understand that I can create my own fuction by using the word function in lowercase, followed by the name with () includung the perameters inside the (). Curly brackets are included after that {}
+function coinFlipper(Heads, Tails) { // I understand that I can create my own fuction by using the word function in lowercase, followed by the name with () includung the perameters inside the (). Curly brackets are included after that {}
 
-// I understand that in this area I would add more information like a loop or if/else statement.     
+// I understand that in this area I would add more information like a loop or if/else statement.  
+  if c
 }
