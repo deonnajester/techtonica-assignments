@@ -1,7 +1,12 @@
 import { useState } from 'react'
 import './App.css'
 
-function App() {
+// This is the section where i add the useState information. I understand useState is the functionality of how the game will react with the player. Definition from REACT - useState is a built-in React Hook that lets you add and manage state variables inside functional components
+function App() { 
+  // using const means that the varible will not change later
+  // Fuctions for the game: coin-fliping, coin-result, heads or tails
+  // 
+  //
   const [count, setCount] = useState(0);
 
   return (
