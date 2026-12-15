@@ -7,7 +7,9 @@ function App() {
   // Fuctions for the game: coin-fliping, coin-result, heads or tails
   // 
   //
-  const [count, setCount] = useState(0);
+  const [coinFlipping, setFlipping] = useState(0);
+  const [userChoice, setUserChoice] = useState(0);
+  const [coinResult, setCoinResult] = useState(0);
 
   return (
 
