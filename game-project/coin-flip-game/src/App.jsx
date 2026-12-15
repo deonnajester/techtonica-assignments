@@ -13,7 +13,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
 
-        <div>
+        <div className="coin-section"> 
           <h1>Flip This Coin</h1>
           <p>
            PARAGRAH FILLER
@@ -27,4 +27,4 @@ function App() {
           Count is {count}
         </button>
       </section>
-
+}
