@@ -12,7 +12,10 @@ function App() {
   const [coinResult, setCoinResult] = useState(null);
 
   function handleClick() {
-    setCoinFlipping()
+   if (CoinFlipping) return;
+
+   setUserChoice();
+   setCoinFlipping();
   }
 
   return (
