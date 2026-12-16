@@ -29,7 +29,7 @@ function App() {
         <div className="coin-section"> 
           <h1>Flip This Coin</h1>
           <p>
-           PARAGRAH FILLER
+           A game of chance to be had with one another. There is a 50/50 chance split that you would land on heads or tails
           </p>
         </div>
 
@@ -39,4 +39,4 @@ function App() {
       </section>
   )
 }
-export default App
+export default App // i can not believe i was researchig to figure why my react was not working properly. To my surprise, it is always small situations and debugging is helpful.
