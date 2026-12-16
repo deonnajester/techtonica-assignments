@@ -11,7 +11,7 @@ function App() {
   const [userChoice, setUserChoice] = useState(null);
   const [coinResult, setCoinResult] = useState(null);
 
-  function handleClick() {
+  function handleFlip(choice) {
    if (coinFlipping) return;
 
    setUserChoice(choice);
