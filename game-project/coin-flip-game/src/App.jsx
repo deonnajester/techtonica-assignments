@@ -28,8 +28,8 @@ function App() {
           </p>
         </div>
 
-        <button disabled={coinFlippig} onClick={() => handleFlip("heads")}></button>
-        <button disabled={coinFlippig} onClick={() => handleFlip("tails")}></button>
+        <button disabled={coinFlippig} onClick={() => handleFlip("heads")}>Heads</button>
+        <button disabled={coinFlippig} onClick={() => handleFlip("tails")}>Tails</button>
         
       </section>
   )
