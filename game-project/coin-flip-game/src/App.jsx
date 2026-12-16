@@ -7,9 +7,13 @@ function App() {
   // Fuctions for the game: coin-fliping, coin-result, heads or tails
   // 
   //
-  const [coinFlipping, setFlipping] = useState(0);
-  const [userChoice, setUserChoice] = useState(0);
-  const [coinResult, setCoinResult] = useState(0);
+  const [coinFlipping, setCoinFlipping] = useState(null); // const declares the variable [param1 is the varable, peram2 is for the functioning of the variable]
+  const [userChoice, setUserChoice] = useState(null);
+  const [coinResult, setCoinResult] = useState(null);
+
+  function handleClick() {
+    setCoinFlipping()
+  }
 
   return (
 
