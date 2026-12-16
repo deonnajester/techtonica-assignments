@@ -24,17 +24,29 @@ function App() {
   }
 
   return (
+    
 
       <section id="center">
         <div className="coin-section"> 
           <h1>Flip This Coin</h1>
+
+<div className={`coin ${coinFlipping ? "flipping" : ""}`}>
+        {coinFlipping ? "?" : coinResult || "FLIP"}
+      </div>
+
           <p>
            A game of chance to be had with one another. There is a 50/50 chance split that you would land on heads or tails
           </p>
         </div>
 
-        <button disabled={coinFlipping} onClick={() => handleFlip("heads")}>Heads</button>
-        <button disabled={coinFlipping} onClick={() => handleFlip("tails")}>Tails</button>
+        <div>
+        <button disabled={coinFlipping} onClick={() => handleFlip("HEADS")}>
+          Heads
+        </button>
+        <button disabled={coinFlipping} onClick={() => handleFlip("TAILS")}>
+          Tails
+        </button>
+      </div>
         
       </section>
   )
