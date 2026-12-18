@@ -22,7 +22,7 @@ function App(){
    setCoinFlipping(true);
 
 setTimeout(); {
-  let result =
+  let result
   if (Math.random() < 0.5) {
     result = "HEADS";
   } else {
@@ -31,10 +31,7 @@ setTimeout(); {
   
   setCoinResult(result);
   setCoinFlipping(false);
-  
-   
- 
-}
+}, 1000);
 
   return (
     
