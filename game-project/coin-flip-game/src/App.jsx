@@ -21,7 +21,7 @@ function App(){
    setUserChoice(choice);
    setCoinFlipping(true);
 
-setTimeout(); {
+setTimeout(() => {
   let result;
   if (Math.random() < 0.5) {
     result = "HEADS";
