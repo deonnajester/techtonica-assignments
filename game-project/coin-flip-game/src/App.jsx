@@ -21,7 +21,8 @@ function App() {
    setCoinFlipping(true);
 
 setTimeout() {
-  const outcome = Math.random()
+  if 
+  else
 }
    
  
