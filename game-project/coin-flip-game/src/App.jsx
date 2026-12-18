@@ -6,7 +6,7 @@ alert("Flip the coin is a quick game of luck where one player picks heads and th
 export default App // i can not believe i was researchig to figure why my react was not working properly. To my surprise, it is always small situations and debugging is helpful.
 
 // This is the section where i add the useState information. I understand useState is the functionality of how the game will react with the player. Definition from REACT - useState is a built-in React Hook that lets you add and manage state variables inside functional components
-function App() { 
+function App(){ 
   // using const means that the varible will not change later
   // Fuctions for the game: coin-fliping, coin-result, heads or tails
   // 
@@ -58,4 +58,4 @@ setTimeout(result); {
         
       </section>
   )
-}
+  }
