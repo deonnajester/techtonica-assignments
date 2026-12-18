@@ -28,6 +28,9 @@ setTimeout(); {
   } else {
     result = "TAILS";
   }
+  
+  setCoinResult(result);
+  
    
  
 }
