@@ -22,9 +22,10 @@ function App() {
 
 setTimeout() {
   if (Math.random() < 0.5) {
-
+    result = "HEADS";
+  } else {
+    result = "TAILS";
   }
-  else
    
  
 }
