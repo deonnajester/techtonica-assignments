@@ -20,8 +20,12 @@ function App() {
    setUserChoice(choice);
    setCoinFlipping(true);
 
+setTimeout() {
+  const outcome = Math.random()
+}
    
-  }
+ 
+}
 
   return (
     
