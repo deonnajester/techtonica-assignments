@@ -21,9 +21,10 @@ function App() {
    setCoinFlipping(true);
 
 setTimeout() {
-  if 
+  if (Math.random() < 0.5) {
+
+  }
   else
-}
    
  
 }
