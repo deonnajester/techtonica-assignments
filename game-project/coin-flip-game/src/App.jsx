@@ -22,7 +22,7 @@ function App(){
    setCoinFlipping(true);
 
 setTimeout(); {
-  let result
+  let result;
   if (Math.random() < 0.5) {
     result = "HEADS";
   } else {
@@ -32,10 +32,8 @@ setTimeout(); {
   setCoinResult(result);
   setCoinFlipping(false);
 }, 1000);
-
+  }
   return (
-    
-
       <section id="center">
         <div className="coin-section"> 
           <h1>Flip This Coin</h1>
@@ -57,10 +55,8 @@ setTimeout(); {
           Tails
         </button>
       </div>
-        
       </section>
-  )
-  }
+  );
 }
 
-export default App // i can not believe i was researchig to figure why my react was not working properly. To my surprise, it is always small situations and debugging is helpful.
+export default App; // i can not believe i was researchig to figure why my react was not working properly. To my surprise, it is always small situations and debugging is helpful.
