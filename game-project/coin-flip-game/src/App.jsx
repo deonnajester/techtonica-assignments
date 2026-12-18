@@ -30,6 +30,7 @@ setTimeout(); {
   }
   
   setCoinResult(result);
+  setCoinFlipping(false);
   
    
  
