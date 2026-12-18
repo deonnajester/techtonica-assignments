@@ -3,7 +3,7 @@ import "./App.css"
 
 alert("Flip the coin is a quick game of luck where one player picks heads and the other player picks tails before a coin is thrown in the air and when it hits the surface area being used. Whichever side faces up when it lands wins. It is used as a fast way to determine a discision or a friendly game between friends. The odds are 50/50! Do you need a tie breaker... try the 'Best Two out of Three' flips Enjoy!!'" ); // I made the comment that this is a function. After researching on google this is called a method not a function because i did not use function before the method
 // 
-export default App // i can not believe i was researchig to figure why my react was not working properly. To my surprise, it is always small situations and debugging is helpful.
+
 
 // This is the section where i add the useState information. I understand useState is the functionality of how the game will react with the player. Definition from REACT - useState is a built-in React Hook that lets you add and manage state variables inside functional components
 function App(){ 
@@ -60,3 +60,5 @@ setTimeout(result); {
   )
   }
 }
+
+export default App // i can not believe i was researchig to figure why my react was not working properly. To my surprise, it is always small situations and debugging is helpful.
