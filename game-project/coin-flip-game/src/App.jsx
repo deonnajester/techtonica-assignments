@@ -31,7 +31,7 @@ setTimeout(() => {
   
   setCoinResult(result);
   setCoinFlipping(false);
-}, 1000);
+}, 1000); // this helps my coin to not continously flip
   }
   return (
       <section id="center">
