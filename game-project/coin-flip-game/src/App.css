@@ -35,8 +35,12 @@ body {
   letter-spacing: 2px;
   text-transform: uppercase;
   color: #f5d061;
+}
 
-
+.coin-section p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #d6cbe6;
 }
 .counter {
   font-size: 16px;
