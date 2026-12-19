@@ -1,5 +1,7 @@
 *{
   box-sizing; border-box;
+  margin: 0;
+
 }
 
 
@@ -24,7 +26,6 @@
     outline-offset: 2px;
   }
 }
-
 .hero {
   position: relative;
 
