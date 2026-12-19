@@ -14,6 +14,7 @@ function App(){
   const [coinFlipping, setCoinFlipping] = useState(false); // const declares the variable [param1 is the varable, peram2 is for the functioning of the variable]
   const [userChoice, setUserChoice] = useState(null);
   const [coinResult, setCoinResult] = useState(null);
+  const [correctGuesses, setCorrectGuesses] = useState(0); // feedback from PR
 
   function handleFlip(choice) {
    if (coinFlipping) return;
@@ -30,22 +31,30 @@ setTimeout(() => {
   }
   
   setCoinResult(result);
+  if (choice == coinResult){setCorrectGuesses(correctGuesses => correctGuesses + 1)} // feedback from PR
   setCoinFlipping(false);
 }, 1000); // this helps my coin to not continously flip
   }
+
+
   return (
       <section id="center">
         <div className="coin-section"> 
           <h1>Flip This Coin</h1>
 
 <div className={`coin ${coinFlipping ? "flipping" : ""}`}>
-        {coinFlipping ? "?" : coinResult || "FLIP"}
+        {coinFlipping ? "......." : coinResult || "FLIP"}
       </div>
-
           <p>
            A game of chance to be had with one another. There is a 50/50 chance split that you would land on heads or tails
           </p>
         </div>
+
+        <div>
+          <p>
+            Correct Guesses:{correctGuesses}
+          </p>
+        </div> 
 
         <div>
         <button disabled={coinFlipping} onClick={() => handleFlip("HEADS")}>
