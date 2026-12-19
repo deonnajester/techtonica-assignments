@@ -10,7 +10,7 @@ A simple React coin-flipping game where players pick **Heads** or **Tails**, wat
 
 ## Visuals & Deployment
 
-- **Screenshot / Demo:** Add a screenshot or GIF of the coin UI here ![Flip This Coin interface showing the coin and Heads/Tails buttons](assets/coin-demo.png)
+- **Screenshot / Demo:** Add a screenshot or GIF of the coin UI here ![Flip This Coin interface showing the coin and Heads/Tails buttons](src/assets/flip-the-coin.png)
 - **Live Demo:** Add your deployed URL here once published (for example, `https://your-username.github.io/flip-this-coin/`).
 
 ## Running Locally
