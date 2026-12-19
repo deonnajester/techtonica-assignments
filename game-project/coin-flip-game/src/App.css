@@ -1,0 +1,80 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background: radial-gradient(circle at top, #2e1a47, #120b1c);
+  color: #EBDFB2;
+  min-height: 100vh;
+}
+
+#center{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;;
+  text-align: center;
+}
+
+.coin-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 480px;
+  margin-bottom: 2rem;
+}
+
+.coin-section h1 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f5d061;
+}
+
+.coin-section p {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #d6cbe6;
+}
+
+.coin {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: grid;
+  align-items: center;
+  font-size: 2.0rem;
+  font-weight: 800;
+  letter-spacing: 10px;
+  color: #4a3200;
+  background: radial-gradient(circle at 30% 30%, #ffe891, #e0aa2b 65%, #9e6f08);
+  border: 6px solid #f7d97e;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.45), inset 0 0 18px rgba(255, 255, 255, 0.45);
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+button {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;  
+background: #f5d061;
+color: #1e122e;
+border: none;
+border-radius: 999px;
+padding: 0.85rem 2.2rem;
+font-size: 1.05rem;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 1px;
+cursor: pointer;
+margin: 0 0.6rem;
+box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+transition: transform 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
