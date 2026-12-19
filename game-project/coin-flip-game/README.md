@@ -1,16 +1,21 @@
-# React + Vite
+# Flip This Coin
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React coin-flipping game where players pick **Heads** or **Tails**, watch an animated coin spin, and see whether their guess matches the 50/50 outcome.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Pick **Heads** or **Tails** with disabled buttons while a flip is in progress.
+- Animated coin state (`.....` while flipping, `HEADS` or `TAILS` after landing).
+- Displays a brief rules alert on load and tracks your latest choice and result.
 
-## React Compiler
+## Visuals & Deployment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Screenshot / Demo:** ![Flip This Coin interface showing the coin and Heads/Tails buttons](src/assets/flip-the-coin.png)
+- **Live Demo:** Add your deployed URL here once published (for example, `https://your-username.github.io/flip-this-coin/`).
 
-## Expanding the ESLint configuration
+## Running Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository and enter the project folder:
+   ```bash
+   git clone <your-repo-url>
+   cd <your-project-folder>
